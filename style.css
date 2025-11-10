@@ -1,0 +1,365 @@
+body {
+  margin: 0;
+  font-family: 'Poppins', sans-serif;
+  color: #222;
+  background: #fff;
+  transition: background 0.4s, color 0.4s;
+}
+
+/* Sticky Navbar */
+header.sticky {
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  background: #007bff;
+  color: white;
+  padding: 10px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+nav a :hover{
+  color: rgb(255, 0, 0);
+  text-decoration: none;
+  margin: 0 8px;
+}
+
+nav a.active {
+  text-decoration: underline;
+}
+
+#themeToggle {
+  background: white;
+  color: #007bff;
+  border: none;
+  border-radius: 5px;
+  padding: 5px 10px;
+  cursor: pointer;
+}
+
+/* Hero Section */
+.hero {
+  position: relative;
+  text-align: center;
+  height: 80vh;
+  overflow: hidden;
+}
+
+.bg-image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  filter: brightness(70%);
+  z-index: 1;
+}
+
+.hero-text {
+  position: absolute;
+  top: 40%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  z-index: 2;
+  color: white;
+  text-shadow: 2px 2px 8px #000;
+}
+
+.btn {
+  display: inline-block;
+  margin-top: 10px;
+  padding: 10px 20px;
+  background: #007bff;
+  color: white;
+  border-radius: 5px;
+  text-decoration: none;
+}
+
+/* Floating Image Layout */
+.home-info {
+  padding: 50px;
+}
+
+.float-left {
+  float: left;
+  width: 45%;
+  margin-right: 20px;
+  border-radius: 10px;
+}
+
+.float-right {
+  float: right;
+  width: 45%;
+  margin-left: 20px;
+  border-radius: 10px;
+}
+
+.text-box {
+  padding: 20px;
+}
+
+/* Places Cards */
+.places-gallery {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 20px;
+  padding: 40px;
+}
+
+.card {
+  width: 250px;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+  background: #f9f9f9;
+  transition: transform 0.3s;
+}
+
+.card:hover {
+  transform: scale(1.05);
+}
+
+.card img {
+  width: 100%;
+  height: 160px;
+  object-fit: cover;
+}
+
+/* Contact */
+.contact form {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+  margin-top: 20px;
+}
+
+input, textarea {
+  width: 300px;
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+}
+
+button {
+  background: #007bff;
+  color: white;
+  border: none;
+  padding: 10px 15px;
+  border-radius: 5px;
+}
+
+/* Footer */
+footer {
+  text-align: center;
+  background: #007bff;
+  color: white;
+  padding: 10px;
+  margin-top: 30px;
+}
+
+/* 🌙 Dark Mode */
+.dark-mode {
+  background: #121212;
+  color: #eee;
+}
+
+.dark-mode header {
+  background: #1e1e1e;
+}
+
+.dark-mode footer {
+  background: #1e1e1e;
+}
+
+.dark-mode .card {
+  background: #1e1e1e;
+  color: #ddd;
+}
+
+/* Adventures Await Section */
+.adventure {
+  padding: 60px;
+  background: #f4f9ff;
+  text-align: center;
+}
+
+.adventure h2 {
+  color: #007bff;
+  font-size: 28px;
+  margin-bottom: 10px;
+}
+
+.adventure p.intro {
+  color: #444;
+  font-size: 16px;
+  margin-bottom: 40px;
+}
+
+.adventure-gallery {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 25px;
+}
+
+.adventure-card {
+  width: 280px;
+  background: white;
+  border-radius: 12px;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+  overflow: hidden;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  z-index: 1;
+}
+
+.adventure-card img {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+}
+
+.adventure-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 10px 25px rgba(0,0,0,0.3);
+  z-index: 2;
+}
+
+.adventure-card h3 {
+  margin: 10px 0;
+  color: #007bff;
+}
+
+.adventure-card p {
+  padding: 0 15px 15px;
+  font-size: 14px;
+  color: #555;
+}
+
+.adventure i {
+  margin-right: 6px;
+}
+
+.center {
+  margin-top: 30px;
+}
+
+.btn i {
+  margin-right: 5px;
+}
+
+/* Dark Mode for Adventure Section */
+.dark-mode .adventure {
+  background: #1c1c1c;
+}
+
+.dark-mode .adventure-card {
+  background: #2a2a2a;
+  color: #ddd;
+}
+
+.places {
+  padding: 60px;
+  background: #eef7ff;
+  text-align: center;
+}
+.places-gallery {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 25px;
+}
+.place {
+  width: 270px;
+  background: white;
+  border-radius: 15px;
+  overflow: hidden;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+  transition: transform .3s;
+}
+.place:hover { transform: scale(1.05); }
+.place img {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+}
+.place h3 { margin: 10px; color: #007bff; }
+.place p { padding: 0 15px 20px; color: #444; }
+.place i { margin-right: 5px; }
+
+.contact {
+  background: url('https://images.unsplash.com/photo-1507525428034-b723cf961d3e') center/cover no-repeat;
+  padding: 100px 0;
+  color: white;
+  position: relative;
+}
+.contact .overlay {
+  background: rgba(0, 0, 0, 0.6);
+  padding: 60px;
+  border-radius: 20px;
+  width: 70%;
+  margin: auto;
+  text-align: center;
+}
+.contact form {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  margin-top: 20px;
+}
+.contact input, .contact textarea {
+  padding: 10px;
+  border: none;
+  border-radius: 8px;
+}
+.contact button {
+  background: #ff9800;
+  border: none;
+  color: white;
+  padding: 10px;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+.contact button:hover {
+  background: #e68900;
+}
+.socials a {
+  color: white;
+  font-size: 24px;
+  margin: 10px;
+  transition: 0.3s;
+}
+.socials a:hover { color: #ffd700; }
+
+.about {
+  padding: 60px;
+  background: linear-gradient(to right, #f9fcff, #e3f2fd);
+  text-align: center;
+}
+.about h2 { color: #007bff; margin-bottom: 10px; }
+.about p { color: #444; max-width: 700px; margin: auto; line-height: 1.7; }
+.team {
+  margin-top: 40px;
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+  flex-wrap: wrap;
+}
+.member {
+  background: white;
+  border-radius: 15px;
+  padding: 15px;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+  width: 200px;
+  transition: transform .3s;
+}
+.member:hover { transform: translateY(-10px); }
+.member img {
+  width: 100%;
+  height: 180px;
+  border-radius: 10px;
+  object-fit: cover;
+}
+.member h4 { margin: 10px 0; color: #007bff; }
+.member p { color: #555; }
